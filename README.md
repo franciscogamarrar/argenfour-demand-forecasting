@@ -138,6 +138,7 @@ argenfour-demand-forecasting/
 │   ├── pipeline.py      end-to-end run and report
 │   └── validate.py      dashboard figures from the published dataset
 ├── data/argenfour_dataset.xlsx
+├── docs/                consulting case presentation (PowerPoint)
 ├── tests/test_pipeline.py
 └── requirements.txt
 ```
@@ -147,6 +148,12 @@ argenfour-demand-forecasting/
 The results are published as a Power BI semantic model and an executive dashboard on Microsoft Fabric. The dashboard has four pages: Home, Executive Summary, Demand Analysis and Demand Planning.
 
 * Interactive demo (public): https://claude.ai/artifact/3sPagN459GtKpGZgyQAhub
+
+## Presentation
+
+The business case as a 10-slide deck: problem, scope, architecture, model, results, dashboard and recommendations. It includes speaker notes.
+
+* [Demand forecasting & inventory optimization — consulting case (PowerPoint)](docs/Demand%20forecasting%20%26%20inventory%20optimization%20%E2%80%94%20consulting%20case.pptx)
 
 ## Author & contact
 
