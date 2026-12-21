@@ -151,7 +151,7 @@ The results are published as a Power BI semantic model and an executive dashboar
 
 ## Presentation
 
-The business case as a 10-slide deck: problem, scope, architecture, model, results, dashboard and recommendations. It includes speaker notes.
+The business case as a 10-slide deck: problem, scope, architecture, model, results, dashboard and recommendations.
 
 * [Demand forecasting & inventory optimization — consulting case (PowerPoint)](docs/Demand%20forecasting%20%26%20inventory%20optimization%20%E2%80%94%20consulting%20case.pptx)
 
